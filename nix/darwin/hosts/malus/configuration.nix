@@ -61,7 +61,7 @@ in
   launchd.user.agents.syncthing = {
     serviceConfig = {
       Label = "org.syncthing.syncthing";
-      ProgramArguments = [ "${pkgs.syncthing}/bin/syncthing" "-no-browser" "-no-restart" ];
+      ProgramArguments = [ "${pkgs.syncthing}/bin/syncthing" "serve" "--no-browser" "--no-restart" ];
       KeepAlive = true;
       RunAtLoad = true;
       ProcessType = "Background";
